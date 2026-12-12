@@ -1,50 +1,42 @@
-<h1 align="center">Hai, saya Kikii.</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Kikii.</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📊 GitHub Stats & Trophies
 
 <p align="center">
-  Pengembang web & aplikasi yang suka membangun hal-hal berguna dari nol.<br>
-  
+  <img src="https://github-readme-stats.vercel.app/api?username=quarterlifecrisiss&show_icons=true&theme=default&hide_border=true&bg_color=ffffff" alt="quarterlifecrisiss's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=quarterlifecrisiss&theme=default&hide_border=true&cache_seconds=86400" alt="quarterlifecrisiss's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=quarterlifecrisiss&label=Profile+views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=quarterlifecrisiss&layout=compact&theme=default&hide_border=true&bg_color=ffffff" alt="Top Languages" />
 </p>
-
----
-
-## 🧑‍💻 Tentang saya
-
-- 🔭 Sedang membangun aplikasi perpustakaan dan beberapa proyek web
-- 🌱 Sedang belajar **Flutter & Dart** untuk membuat aplikasi mobile
-- 💬 Tanya saya soal HTML, CSS, JavaScript, atau desain antarmuka
-- 📫 Kontak ada di bagian bawah
-
-## 🚀 Proyek
-
-| Proyek                                                                         | Deskripsi                                                                                 |
-| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
-| [**PustakaHara**](https://github.com/quarterlifecrisiss/pustakahara)           | Aplikasi perpustakaan: pencarian buku, peminjaman, pengembalian, deadline, dan notifikasi |
-| [**Sway-jarnya Boba**](https://github.com/quarterlifecrisiss/sway-jarnya-boba) | Web toko boba dengan halaman Menu dan Kasir, lengkap dengan invoice                       |
-| [**Thibbun Nabawi**](https://github.com/quarterlifecrisiss/thibbun-nabawi)     | Web resep nabawi dengan kamus bahan, kotak masuk, dan login nama                          |
-
-## 🛠️ Tech stack
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-## 📊 Statistik GitHub
-
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=quarterlifecrisiss&show_icons=true&hide_border=true&theme=default" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quarterlifecrisiss&layout=compact&hide_border=true" />
+  <img src="https://github-profile-trophy.vercel.app/?username=quarterlifecrisiss&theme=flat&no-frame=true&row=1&column=6" alt="kikii gallagher's GitHub Trophies" />
 </p>
-
-## 🤝 Mari terhubung
-
 <p align="center">
-  <a href="mailto:kaonashiie@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/kikiiwasnevermeant"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=quarterlifecrisiss&theme=minimal&hide_border=true&bg_color=ffffff" alt="quarterlifecrisiss's Activity Graph" width="100%" />
 </p>
+
+## 🛠️ Languages & Tools
+
+> ## Mobile
+
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Frontend
+
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg" alt="jQuery" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend & Database
+
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/notion/notion-original.svg" alt="Notion" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+
+<p align="center"><a href="https://www.instagram.com/kikiiwasnevermeant" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Instagram.svg" alt="Instagram" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:kaonashiie@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
