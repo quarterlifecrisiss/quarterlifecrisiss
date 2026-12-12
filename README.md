@@ -58,7 +58,12 @@
 
 <!-- Daftar ini dibuat otomatis dari repo publik oleh .github/workflows/projects.yml -->
 <!-- PROJECTS:START -->
-- _(jalankan workflow "Update Projects" untuk mengisi daftar ini)_
+- **[my-coffee-journal](https://github.com/quarterlifecrisiss/my-coffee-journal)** — Tanpa deskripsi `CSS`
+- **[Pertemuan-4](https://github.com/quarterlifecrisiss/Pertemuan-4)** — Tanpa deskripsi
+- **[Pertemuan-5](https://github.com/quarterlifecrisiss/Pertemuan-5)** — Tanpa deskripsi
+- **[Pertemuan-6](https://github.com/quarterlifecrisiss/Pertemuan-6)** — Tanpa deskripsi
+- **[Pertemuan-7](https://github.com/quarterlifecrisiss/Pertemuan-7)** — Tanpa deskripsi
+- **[Pertemuan-8](https://github.com/quarterlifecrisiss/Pertemuan-8)** — Tanpa deskripsi `Jupyter Notebook`
 <!-- PROJECTS:END -->
 
 ---
