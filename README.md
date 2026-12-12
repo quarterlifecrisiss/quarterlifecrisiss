@@ -3,14 +3,14 @@
 <h1>Rizky Angfauzy</h1>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=550&lines=Information+Technology+'25+%E2%80%94+UIN+Salatiga;Fedora+Linux+Daily+Driver+%E2%80%A2+SysAdmin+%26+Logic;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript+%E2%80%A2+Figma" alt="Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=550&lines=Information+Technology+'25" alt="Subtitle" />
 </a>
 
 <br>
 
 <p align="center">
-  <a href="https://www.instagram.com/azyskhrul">
-    <img height="28" src="https://img.shields.io/badge/Instagram-%40azyskhrul-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
+  <a href="https://www.instagram.com/kikiiwasnevermeant">
+    <img height="28" src="https://img.shields.io/badge/Instagram-%40kikiiwasnevermeant-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
   <img height="28" src="https://img.shields.io/badge/Fedora_Linux-Workstation-161B22?style=for-the-badge&logo=fedora&logoColor=51A2DA" alt="Fedora" />
   <a href="https://uinsalatiga.ac.id">
@@ -38,18 +38,3 @@
 </p>
 
 </div>
-
-<details>
-<summary><sub>Selected projects</sub></summary>
-
-<!-- Daftar ini dibuat otomatis dari repo publik oleh .github/workflows/projects.yml -->
-<!-- PROJECTS:START -->
-- **[my-coffee-journal](https://github.com/quarterlifecrisiss/my-coffee-journal)** — Tanpa deskripsi `CSS`
-- **[Pertemuan-4](https://github.com/quarterlifecrisiss/Pertemuan-4)** — Tanpa deskripsi
-- **[Pertemuan-5](https://github.com/quarterlifecrisiss/Pertemuan-5)** — Tanpa deskripsi
-- **[Pertemuan-6](https://github.com/quarterlifecrisiss/Pertemuan-6)** — Tanpa deskripsi
-- **[Pertemuan-7](https://github.com/quarterlifecrisiss/Pertemuan-7)** — Tanpa deskripsi
-- **[Pertemuan-8](https://github.com/quarterlifecrisiss/Pertemuan-8)** — Tanpa deskripsi `Jupyter Notebook`
-<!-- PROJECTS:END -->
-
-</details>
