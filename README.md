@@ -16,7 +16,7 @@
   <img src="https://github-profile-trophy.vercel.app/?username=quarterlifecrisiss&theme=flat&no-frame=true&row=1&column=6" alt="kikii gallagher's GitHub Trophies" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=quarterlifecrisiss&theme=minimal&hide_border=true&bg_color=ffffff" alt="quarterlifecrisiss's Activity Graph" width="100%" />
+  <img src="https://github-activity-graph.vercel.app/graph?username=quarterlifecrisiss&theme=minimal&hide_border=true&bg_color=ffffff" alt="quarterlifecrisiss's Activity Graph" width="100%" />
 </p>
 
 ## 🛠️ Languages & Tools
